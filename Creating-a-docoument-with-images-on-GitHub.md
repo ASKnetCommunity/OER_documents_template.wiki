@@ -5,18 +5,18 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
 ## 1. Choose the template repository
    - Navigate to the template repository [`OER_documents_template`](https://github.com/ASKnetCommunity/OER_documents_template/tree/main)
    - Click on `Use this template`
-   - Choose `Create a new repository   
+   - Choose `Create a new repository  
 
 
-     ![screenshot of choosing a template repository](/images/use_template.png)  
+     <img width="800" alt="screenshot of choosing a template repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/51616b62-f067-4df8-8612-8e6ad2ca3ff5">  
 
 
 ## 2. Create your repository
   - Give your repository a meaningful name
   - Choose `Public` 
-  - Click on `Create repository`
+  - Click on `Create repository`  
 
-      ![screenshot of creating the repository](/images/create_repository.jpg)  
+      <img width="800" alt="screenshot of creating the repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/c55255c0-407f-48c0-9159-6862b100e97b">  
 
 
 ## 3. Create your document
@@ -24,27 +24,27 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - Write your document (by using markdown syntax) inside here and **delete the rest of this text**
    - Save your document by clicking on the green `Commit changes...` - button (following image, first row, right hand)
    - It is advisable to briefly describe in the text field for the `Commit message` (especially if you work in a collaborative environment) what you did
-   - Click the green `Commit changes` - button
+   - Click the green `Commit changes` - button  
+  
 
+      <img width="800" alt="screenshot of creating the document" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/a0cb3c17-9ad8-402c-945b-cec9fbf04caf">  
 
-     ![screenshot of creating the repository](/images/create_document.png)  
 
 
 ## 4. Integragte images in your document
    - Navigate to the `images`-folder
    - Click on `Add file` - dropdown
-   - Choose `Upload files`
+   - Choose `Upload files`  
 
-   
-     ![screenshot of uploading an image](/images/upload_files.png)  
-
+      <img width="800" alt="screenshot of uploading an image" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/a22df597-6aa7-4064-9533-d7a9003b9f49">
+  
 
    - Drag and drop your images on the intended area
    - the files for the upload will be displayed underneath that area
-   - click the green `Commit changes` - button
+   - click the green `Commit changes` - button  
 
 
-     ![screenshot of uploading an image part 2](/images/upload_files_2.png)  
+     <img width="800" alt="screenshot of uploading an image part 2" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/f81f0c9d-8e1c-4ffd-943b-47f91dc25249">  
 
 
    - Navigate back to your document
@@ -56,7 +56,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
      - This code gives your image a descirbing alternative short text, or name (important in case the image cant be pictured)
      - provides the path to where the image is saved (in the `images`-folder)
      - tells which one to choose (in case there are more than one images in the folder).
-     - Don't forget to choose the right file type behind the `.`(png, jpg, etc.)
+     - Don't forget to choose the right file type behind the `.`(png, jpg, etc.)  
 
 
 **Note: Please use images with less file sizes, they should not go beyond 500 KB (= 0.5 MB).** :+1:  
