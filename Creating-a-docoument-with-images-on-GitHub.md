@@ -62,7 +62,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
 **Note: Please use images with less file sizes, they should not go beyond 500 KB (= 0.5 MB).** :+1:  
 
 
-## Information about Markdown Language
+## 5. Information about Markdown Language
 
 "Markdown is a lightweight markup language for creating formatted text using a plain-text editor. John Gruber created Markdown in 2004 as a markup language that is appealing to human readers in its source code form. Markdown is widely used in blogging, instant messaging, online forums, collaborative software, documentation pages, and readme files." (cited from [Wikipedia](https://en.wikipedia.org/wiki/Markdown))
 
