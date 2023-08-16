@@ -76,7 +76,6 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
 
 Please use different **hierarchy levels of headlines** to structure your document!  
 
-```
 **This is bold text**  
 `**This is bold text** ` 
 _This text is italicized_  
