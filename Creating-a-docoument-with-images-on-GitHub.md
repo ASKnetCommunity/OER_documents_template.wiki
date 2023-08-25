@@ -60,7 +60,13 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
 
 
 **Note: Please use images with less file sizes, they should not go beyond 500 KB (= 0.5 MB).** :+1:  
+You can use Gimp, Inkscape or online tools like [resizepixel](https://www.resizepixel.com/) to crop images and reduce the file size.
 
+Another way to integrated images in a markdown document is by using the HTML-image tag. The HTML tag has the advantage of setting a specific width.
+```
+<img width="800" alt="description" src="image.jpg">
+```
+**Note: Never use a space character in your file name! Use `-` or `_` to spereate words in your file.
 
 ## 5. Information about Markdown Language
 
