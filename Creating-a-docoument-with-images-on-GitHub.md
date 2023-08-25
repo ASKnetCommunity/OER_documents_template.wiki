@@ -66,7 +66,7 @@ Another way to integrated images in a markdown document is by using the HTML-ima
 ```
 <img width="800" alt="description" src="image.jpg">
 ```
-**Note: Never use a space character in your file name! Use `-` or `_` to spereate words in your file.
+**Note: Never use a space character in your file name! Use `-` or `_` to spereate words in your file.**
 
 ## 5. Information about Markdown Language
 
