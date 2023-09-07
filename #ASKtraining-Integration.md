@@ -2,7 +2,7 @@
 
 ![citrus](OER_documents_template.wiki/images/citrüs.jpg)
 
-[[/images/citrüs.jpg|ALT TEXT]]
+https://raw.githubusercontent.com/wiki/[ASKnetCommunity]/[[OER_documents_template]]/[citrüs.jpg]
 
 # Modulues and Resources
 
