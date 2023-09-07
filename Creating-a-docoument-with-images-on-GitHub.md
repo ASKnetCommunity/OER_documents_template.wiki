@@ -1,8 +1,8 @@
-This repository is a template for creating documents in the environment of GitHub. It explains especially how to upload and link images into your document. Use this template repository for creating your own documents and repositories. 
+The repository to which this wiki is attached is a template for creating documents in the environment of GitHub. This side of the wiki explains especially how to upload and link images into your document. Use the template repository for creating your own documents and repositories. 
 
 For further information about GitHub visit: [ASKnet GitHub Guidance](https://asknet-open-training.github.io/Github-Guidance/)
 
-## 1. Choose the template repository
+# 1. Choose the template repository
    - Navigate to the template repository [`OER_documents_template`](https://github.com/ASKnetCommunity/OER_documents_template/tree/main)
    - Click on `Use this template`
    - Choose `Create a new repository  
@@ -11,7 +11,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
      <img width="800" alt="screenshot of choosing a template repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/51616b62-f067-4df8-8612-8e6ad2ca3ff5">  
 
 
-## 2. Create your repository
+# 2. Create your repository
   - Give your repository a meaningful name
   - Choose `Public` 
   - Click on `Create repository`  
@@ -19,7 +19,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
       <img width="800" alt="screenshot of creating the repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/c55255c0-407f-48c0-9159-6862b100e97b">  
 
 
-## 3. Create your document
+# 3. Create your document
    - Give your document a meaningful name (following image, first row, pink highlighted)
    - Write your document (by using markdown syntax) inside here and **delete the rest of this text**
    - Save your document by clicking on the green `Commit changes...` - button (following image, first row, right hand)
@@ -30,8 +30,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
       <img width="800" alt="screenshot of creating the document" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/a0cb3c17-9ad8-402c-945b-cec9fbf04caf">  
 
 
-
-## 4. Integragte images in your document
+# 4. Integragte images in your document
    - Navigate to the `images`-folder
    - Click on `Add file` - dropdown
    - Choose `Upload files`  
@@ -68,7 +67,8 @@ Another way to integrated images in a markdown document is by using the HTML-ima
 ```
 **Note: Never use a space character in your file name! Use `-` or `_` to spereate words in your file.**
 
-## 5. Information about Markdown Language
+
+# 5. Information about Markdown Language
 
 "Markdown is a lightweight markup language for creating formatted text using a plain-text editor. John Gruber created Markdown in 2004 as a markup language that is appealing to human readers in its source code form. Markdown is widely used in blogging, instant messaging, online forums, collaborative software, documentation pages, and readme files." (cited from [Wikipedia](https://en.wikipedia.org/wiki/Markdown))
 
