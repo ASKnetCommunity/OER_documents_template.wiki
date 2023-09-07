@@ -1,6 +1,6 @@
 # Fork a Repository
 
-[[/images/citrüs.jpg]]
+![SID_import](images/citrüs.jpg)
 
 # Modulues and Resources
 
