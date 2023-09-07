@@ -1,6 +1,6 @@
 # Fork a Repository
 
-![citrus](/images/citrüs.jpg)
+[[/images/citrüs.jpg]]
 
 # Modulues and Resources
 
