@@ -1,6 +1,6 @@
 # Fork a Repository
 
-![SID_import](images/citrüs.jpg)
+![citrus](OER_documents_template.wiki/images/citrüs.jpg)
 
 [[/images/citrüs.jpg|ALT TEXT]]
 
