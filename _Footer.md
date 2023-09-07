@@ -1,1 +1,2 @@
-![asknet-logo.png](https://github.com/ASKnetCommunity/OER_documents_template/blob/main/images/asknet-logo.png)
+
+<img class="center" alt="asknet-logo" src="https://github.com/ASKnetCommunity/OER_documents_template/blob/main/images/asknet-logo.png">
