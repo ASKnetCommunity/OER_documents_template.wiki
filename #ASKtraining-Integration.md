@@ -1,6 +1,6 @@
 # Fork a Repository
 
-![citrus](OER_documents_template.wiki/images/citrüs.jpg)
+![citrus](/OER_documents_template.wiki/images/citrüs.jpg)
 
 ![citrus](https://raw.githubusercontent.com/wiki/[ASKnetCommunity]/[[OER_documents_template]]/[citrüs.jpg])
 
