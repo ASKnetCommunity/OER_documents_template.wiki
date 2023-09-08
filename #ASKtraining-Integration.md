@@ -1,8 +1,16 @@
 # Fork a Repository
 
-![citrus](/OER_documents_template.wiki/images/citrüs.jpg)
 
-![citrus](https://raw.githubusercontent.com/wiki/[ASKnetCommunity]/[[OER_documents_template]]/[citrüs.jpg])
+![citrus](https://github.com/ASKnetCommunity/OER_documents_template/blob/main/wiki/images/citrus.jpg)
+
+![citrus](https://github.com/ASKnetCommunity/OER_documents_template.wiki/blob/main/wiki/images/citrus.jpg)
+
+![citrus](https://github.com/ASKnetCommunity/OER_documents_template.wiki/images/citrus.jpg)
+
+![citrus](wiki/images/citrus.jpg)
+
+![citrus](images/citrus.jpg)
+
 
 # Modulues and Resources
 
