@@ -5,3 +5,4 @@ This wiki is designed for members of **#ASKnet** and contributors alike. It serv
 ![ASKnet Logo](https://github.com/ASKnetCommunity/OER_documents_template/blob/main/images/asknet-logo.png)
 
 ![ASKnet Logo](OER_documents_template/blob/main/images/asknet-logo.png)
+![ASKnet Logo](images/asknet-logo.png)
