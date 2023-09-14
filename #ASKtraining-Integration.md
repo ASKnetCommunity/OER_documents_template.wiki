@@ -9,14 +9,10 @@ Forking a repository is creating new copy of an existing repository. Forking all
 - Navigate to the [ASKnetCommunity Training](https://github.com/ASKnetCommunity/Training) repository
 - Click on `Fork` 
 
-![Click on Fork](images/click_fork.png)
-
 <img width="800" alt="Click on Fork" src="images/click_fork.png">  
 
 - In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
 - Click on `Create fork`
-
-![Create fork](images/create_fork.png)
 
 <img width="500" alt="Create Fork" src="images/create_fork.png">  
 
