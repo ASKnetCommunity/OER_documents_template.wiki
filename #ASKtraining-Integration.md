@@ -18,7 +18,7 @@ Forking a repository is creating new copy of an existing repository. Forking all
 
 ![Create fork](images/create_fork.png)
 
-<img width="800" alt="Create Fork" src="images/create_fork.png">  
+<img width="500" alt="Create Fork" src="images/create_fork.png">  
 
 - You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
