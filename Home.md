@@ -4,6 +4,5 @@ This wiki is designed for members of **#ASKnet** and contributors alike. It serv
 
 <p align="center" width="100%"><img width="800" alt="ASKnet Logo" src="https://github.com/ASKnetCommunity/OER_documents_template/blob/main/images/asknet-logo.png"></p>
 
-![ASKnet Logo](https://github.com/ASKnetCommunity/OER_documents_template/blob/main/images/asknet-logo.png)</p>
 
 
