@@ -14,7 +14,8 @@ Forking a repository is creating new copy of an existing repository. Forking all
 - In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
 - Click on `Create fork`
 
-<img width="500" alt="Create Fork" src="images/create_fork.png">  
+<p align="center" width="100%">
+<img width="500" alt="Create Fork" src="images/create_fork.png"></p>
 
 - You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
