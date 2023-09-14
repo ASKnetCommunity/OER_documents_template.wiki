@@ -27,7 +27,7 @@ A Module is a teaching unit on a specific topic. A modul consists of different r
 Such `Modules` and `Resources` files are created on GitHub.
 
 <p align="center" width="100%">
-<img width="800" alt="Create Fork" src="images/module_resource.jpeg"></p>  
+<img width="1000" alt="Create Fork" src="images/module_resource.jpeg"></p>  
 
 # Use of Templates
 
