@@ -16,11 +16,14 @@ Forking a repository is creating new copy of an existing repository. Forking all
 - Click on `Create fork`
 
 <p align="center" width="100%">
-<img width="500" alt="Create Fork" src="images/create_fork.png"></p>  
+<img width="550" alt="Create Fork" src="images/create_fork.png"></p>  
 
 - You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
 # Modulues and Resources
+
+<p align="center" width="100%">
+<img width="800" alt="Create Fork" src="images/module_resource.jpeg"></p>  
 
 # Use of Templates
 
