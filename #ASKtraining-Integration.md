@@ -1,7 +1,22 @@
+# What is a repository
+A repository can be compared to a folder where files and additional subfolders are stored. A repository can have specific a name (like a folder). Additionally descriptions can be added. A repository can be public or private and only accessible to certain people. You decide who can see your content.
+
+The big difference to a simple folder (local or online) is that a repository remembers every change (what was done and by whom). In addition, the differences between the various work statuses can be seen quite clearly.
+
 # Fork a Repository
+Forking a repository is creating new copy of an existing repository. Forking allows you to freely edit a repository without affecting the original copy of the repository. Most commonly, forks are used to either propose changes to someone else’s project or to use someone else’s project as a starting point for your own idea.  
 
-![citrus](images/citrus.jpg)
+- Navigate to the [ASKnetCommunity Training](https://github.com/ASKnetCommunity/Training) repository
+- Click on `Fork` 
 
+![Click on Fork](images/click_fork.png)
+
+- In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
+- Click on `Create fork`
+
+![Create fork](images/create_fork.png)
+
+- You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
 # Modulues and Resources
 
