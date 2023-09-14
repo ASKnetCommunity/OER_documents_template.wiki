@@ -8,7 +8,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - Choose `Create a new repository  
 
 
-     <img width="800" alt="screenshot of choosing a template repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/51616b62-f067-4df8-8612-8e6ad2ca3ff5">  
+     <p align="center" width="100%"><img width="800" alt="using a template repository" src="images/use_template.png"></p>  
 
 
 # 2. Create your repository
@@ -16,7 +16,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
   - Choose `Public` 
   - Click on `Create repository`  
 
-      <img width="800" alt="screenshot of creating the repository" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/c55255c0-407f-48c0-9159-6862b100e97b">  
+      <p align="center" width="100%"><img width="600" alt="creating the repository" src="images/create_repo.jpg"></p>  
 
 
 # 3. Create your document
@@ -25,9 +25,8 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - Save your document by clicking on the green `Commit changes...` - button (following image, first row, right hand)
    - It is advisable to briefly describe in the text field for the `Commit message` (especially if you work in a collaborative environment) what you did
    - Click the green `Commit changes` - button  
-  
 
-      <img width="800" alt="screenshot of creating the document" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/a0cb3c17-9ad8-402c-945b-cec9fbf04caf">  
+      <p align="center" width="100%"><img width="800" alt="creating the document" src="images/create_doc.png"></p>  
 
 
 # 4. Integragte images in your document
@@ -35,7 +34,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - Click on `Add file` - dropdown
    - Choose `Upload files`  
 
-      <img width="800" alt="screenshot of uploading an image" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/a22df597-6aa7-4064-9533-d7a9003b9f49">
+      <p align="center" width="100%"><img width="800" alt="uploading an image" src="images/upload_image.png"></p>
   
 
    - Drag and drop your images on the intended area
@@ -43,7 +42,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - click the green `Commit changes` - button  
 
 
-     <img width="800" alt="screenshot of uploading an image part 2" src="https://github.com/ASKnetCommunity/OER_documents_template/assets/64423638/f81f0c9d-8e1c-4ffd-943b-47f91dc25249">  
+     <p align="center" width="100%"><img width="800" alt="uploading an image step 2" src="images/upload_image2.png"></p>  
 
 
    - Navigate back to your document
