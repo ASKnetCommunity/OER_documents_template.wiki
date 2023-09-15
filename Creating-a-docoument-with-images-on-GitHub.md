@@ -49,7 +49,7 @@ For further information about GitHub visit: [ASKnet GitHub Guidance](https://ask
    - Navigate to the part of your text where the image should appear
    - Copy and paste the following line of code:
      ```
-     ![describing text for your image](/images/file_name.jpg)
+     ![describing text for your image](images/file_name.jpg)
      ```
      - This code gives your image a descirbing alternative short text, or name (important in case the image cant be pictured)
      - provides the path to where the image is saved (in the `images`-folder)
