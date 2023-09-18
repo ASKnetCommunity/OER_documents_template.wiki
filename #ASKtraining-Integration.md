@@ -1,4 +1,4 @@
-# What is a repository
+# What is a Repository
 A repository can be compared to a folder where files and additional subfolders are stored. A repository can have specific a name (like a folder). Additionally descriptions can be added. A repository can be public or private and only accessible to certain people. You decide who can see your content.
 
 The big difference to a simple folder (local or online) is that a repository remembers every change (what was done and by whom). In addition, the differences between the various work statuses can be seen quite clearly.
@@ -20,7 +20,7 @@ Forking a repository is creating new copy of an existing repository. Forking all
 
 - You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
-# Modulues and Resources
+# Modules and Resources
 
 A training program comprises three hierarchical levels. The initial level focuses on the overall training concept. Within this framework, we have `modules` at the second level, each of which contains a collection of `resources` at the third level. Both modules and resources can be either newly created or existing resources can be incorporated into a module.
 
@@ -29,8 +29,26 @@ A module represents a self-contained teaching unit centered around a specific to
 <p align="center" width="100%">
 <img width="1000" alt="Create Fork" src="images/module_resource.jpeg"></p>  
 
-# Use of Templates
+# Creating new Modules and Resources
+## Finding the Templates
+In the forked repository of the [ASKtraining repository](https://github.com/ASKnetCommunity/Training) are templates for creating Modules and Resources. 
+* Path for the template for Modules:
+   > Training/_modules/.template/template.md
 
-# Create Modules and Resources
+* Path for the template for Resources:
+   > Training/_resources/.template/template.md
+
+## Using the Templates
+* Navigate to the template
+* Click on the `Code`-Button in the grey upper row (between `Preview` and `Blame`)
+* Copy the text
+
+<p align="center" width="100%">
+<img width="1000" alt="Create Fork" src="images/template_module.png"></p>  
+
+
+
+## Modules
+## Resources
 
 # Create a Pull Request
