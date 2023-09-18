@@ -57,7 +57,7 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 * **Don't forget the correct file extension / file format!** In this case it's `.md` (for markdown). **Never** use a space character in your file name.
 
 <p align="center" width="100%">
-<img width="600" alt="Create new module part 2" src="images/create_new_module_2.png"></p>  
+<img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>  
 
 ## Modules
 ## Resources
