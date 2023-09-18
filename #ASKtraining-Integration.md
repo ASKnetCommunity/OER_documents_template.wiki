@@ -22,11 +22,7 @@ Forking a repository is creating new copy of an existing repository. Forking all
 
 # Modulues and Resources
 
-A training consists of three levels, the first one is the training in general. A training consists of `Modules` (second level), which in turn contain `Resources` (third level). Modules and Resources can be newly created and already existing Resources can be added to a Module.
-A Module is a teaching unit on a specific topic. A modul consists of different resources. 
-Such `Modules` and `Resources` files are created on GitHub.
-
-A training program comprises three hierarchical levels. The initial level focuses on the overall training concept. Within this framework, we have modules at the second level, each of which contains a collection of resources at the third level. Both modules and resources can be either newly created or existing resources can be incorporated into a module.
+A training program comprises three hierarchical levels. The initial level focuses on the overall training concept. Within this framework, we have `modules` at the second level, each of which contains a collection of `resources` at the third level. Both modules and resources can be either newly created or existing resources can be incorporated into a module.
 
 A module represents a self-contained teaching unit centered around a specific topic and typically includes a variety of resources (e. g. educational resources, tools, etc.). The creation and management of these modules and resources are facilitated through GitHub and integrated on the [#ASKtraining platform](https://training.asknet.community/).
 
