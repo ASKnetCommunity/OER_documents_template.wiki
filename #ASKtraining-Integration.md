@@ -39,13 +39,20 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
    > Training/_resources/.template/template.md
 
 ## Using the Templates
-* Navigate to the template
+* Navigate to the template in your forked repository (path above)
 * Click on the `Code`-Button in the grey upper row (between `Preview` and `Blame`)
 * Copy the text
 
 <p align="center" width="100%">
-<img width="1000" alt="Create Fork" src="images/template_module.png"></p>  
+<img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>  
 
+* Navigate back to the modules folder (if you are creating a new module) 
+* Click on `Add file`, choose `+ Create new file`
+
+<p align="center" width="100%">
+<img width="800" alt="Create new module" src="images/create_new_module.png"></p>  
+
+*
 
 
 ## Modules
