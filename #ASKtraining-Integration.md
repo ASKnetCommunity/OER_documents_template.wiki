@@ -1,22 +1,24 @@
 # What is a Repository
+
 A repository can be compared to a folder where files and additional subfolders are stored. A repository can have specific a name (like a folder). Additionally descriptions can be added. A repository can be public or private and only accessible to certain people. You decide who can see your content.
 
 The big difference to a simple folder (local or online) is that a repository remembers every change (what was done and by whom). In addition, the differences between the various work statuses can be seen quite clearly.
 
 # Fork a Repository
-Forking a repository is creating new copy of an existing repository. Forking allows you to freely edit a repository without affecting the original copy of the repository. Most commonly, forks are used to either propose changes to someone else’s project or to use someone else’s project as a starting point for your own idea.  
+
+Forking a repository is creating new copy of an existing repository. Forking allows you to freely edit a repository without affecting the original copy of the repository. Most commonly, forks are used to either propose changes to someone else’s project or to use someone else’s project as a starting point for your own idea.
 
 - Navigate to the [ASKnetCommunity Training](https://github.com/ASKnetCommunity/Training) repository
-- Click on `Fork` 
+- Click on `Fork`
 
 <p align="center" width="100%">
-<img width="800" alt="Click on Fork" src="images/click_fork.png"></p>  
+<img width="800" alt="Click on Fork" src="images/click_fork.png"></p>
 
 - In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
 - Click on `Create fork`
 
 <p align="center" width="100%">
-<img width="550" alt="Create Fork" src="images/create_fork.png"></p>  
+<img width="550" alt="Create Fork" src="images/create_fork.png"></p>
 
 - You will be automaticly redirected to your fork (copy) of the repository in your personal space
 
@@ -26,40 +28,50 @@ A training program comprises three hierarchical levels. The initial level focuse
 
 A module represents a self-contained teaching unit centered around a specific topic and typically includes a variety of resources (e. g. educational resources, tools, etc.). The creation and management of these modules and resources are facilitated through GitHub and integrated on the [#ASKtraining platform](https://training.asknet.community/).
 
-<p align="center" width="100%">
-<img width="1000" alt="Create Fork" src="images/module_resource.jpeg"></p>  
+span
 
 # Creating new Modules and Resources
-## Finding the Templates
-In the forked repository of the [ASKtraining repository](https://github.com/ASKnetCommunity/Training) are templates for creating Modules and Resources. 
-* Path for the template for Modules:
-   > Training/_modules/.template/template.md
 
+## Finding the Templates
+
+In the forked repository of the [ASKtraining repository](https://github.com/ASKnetCommunity/Training) are templates for creating Modules and Resources.
+
+* Path for the template for Modules:
+
+  > Training/_modules/.template/template.md
+  >
 * Path for the template for Resources:
-   > Training/_resources/.template/template.md
+
+  > Training/_resources/.template/template.md
+  >
 
 ## Using the Templates
-* Navigate to the template in your forked repository (path above)
-* Click on the `Code`-Button in the grey upper row (between `Preview` and `Blame`)
-* Copy the text
+
+* Go to the template in your forked repository (path provided above)
+* Click on the `Code`-Button located in the grey upper row (between `Preview` and `Blame`)
+* Copy the content
 
 <p align="center" width="100%">
-<img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>  
+<img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>
 
-* Navigate back to the modules folder (if you are creating a new module) 
-* Click on `Add file`, choose `+ Create new file`
-
-<p align="center" width="100%">
-<img width="800" alt="Create new module" src="images/create_new_module.png"></p>  
-
-* Past the copied text from the template file into the text area
-* Choose a meaningful / self explaining name for your module
-* **Don't forget the correct file extension / file format!** In this case it's `.md` (for markdown). **Never** use a space character in your file name.
+* Return to the modules folder (if you are creating a new module)
+* Click on `Add file`, then selectchoos `+ Create new file`
 
 <p align="center" width="100%">
-<img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>  
+<img width="800" alt="Create new module" src="images/create_new_module.png"></p>
+
+* Paste the copied content from the template file into the text area
+* Choose a descriptive and self-explanatory name for your module
+* **Don't forget to use the correct file extension / file format!** In this case it should be `.md` (for Markdown). **Never** includeu spaces in your file name.
+
+<p align="center" width="100%">
+<img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>
 
 ## Modules
+
+The file contains various tags, such as `name`, `id`, `url`, `tag`, `description`, etc., and includes explanations for nearly all of these tags. Explanations are introduced with a `#`. The hashtag is utilized for comments. Comments do not impact the code and are not visible when displayed. They serve to clarify the required syntax and provide hints regarding the content. Feel free to remove the explanations.
+
+
 ## Resources
 
 # Create a Pull Request
