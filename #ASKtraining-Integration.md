@@ -76,7 +76,7 @@ The template file contains various tags, such as `name`, `id`, `url`, `tag`, `de
 As for the module file, the `res` tag holds significant importance; 'res' stands for resource. Following this tag, all integrated resources of the module are listed within single quotes, separated by commas, identified by their `ID`.
 
 <p align="center" width="100%">
-<img width="500" alt="example of the res-tag" src="images/res_tag.png"></p>
+<img width="650" alt="example of the res-tag" src="images/res_tag.png"></p>
 
 
 
