@@ -73,13 +73,28 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 
 The template file contains various tags, such as `name`, `id`, `url`, `tag`, `description`, etc., and includes explanations for nearly all of these tags. Explanations are introduced with a `#`. The hashtag is utilized for comments. Comments do not impact the code and are not visible when displayed. They serve to clarify the required syntax and provide hints regarding the content. Feel free to remove the explanations.
 
-As for the module file, the `res` tag holds significant importance; 'res' stands for resource. Following this tag, all integrated resources of the module are listed within single quotes, separated by commas, identified by their `ID`.
+### Module
+
+As for the module file, the `res` tag holds significant importance; 'res' stands for resource. Following this tag, all integrated resources of the module are listed within single quotes, separated by commas, identified by their `ID`. The following image provides an example of the resources used for a DIY Water Filter module.
 
 <p align="center" width="100%">
-<img width="650" alt="example of the res-tag" src="images/res_tag.png"></p>
+<img width="800" alt="example of the res-tag" src="images/res_tag.png"></p>
+
+### Resource
+
+According to the resource file, the `url` tag holds the utmost importance. It establishes the link between the #ASKtraining platform and the **Open Educational Resource** . Simply copy the OER's link and paste it after this tag.
+
+If the OER is a text document hosted on GitHub, use the link provided under the respective headings. **Please note that a single document can be used for multiple resources!**
+
+Following image shows the link symbole provided by a heading.
+
+* Click on the link icon
+* Copy the URL
+* Paste into your resource file
 
 
+<p align="center" width="100%">
+<img width="700" alt="link provided by heading" src="images/heading_link.png"></p>
 
-## Resources
 
 # Create a Pull Request
