@@ -55,13 +55,13 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 <img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>
 
 * Return to the modules folder (if you are creating a new module)
-* Click on `Add file`, then selectchoos `+ Create new file`
+* Click on `Add file`, then select `+ Create new file`
 
 <p align="center" width="100%">
 <img width="800" alt="Create new module" src="images/create_new_module.png"></p>
 
 * Paste the copied content from the template file into the text area
-* Choose a descriptive and self-explanatory name for your module
+* Select a descriptive and self-explanatory name for your module
 * **Don't forget to use the correct file extension / file format!** In this case it should be `.md` (for Markdown). **Never** includeu spaces in your file name.
 
 <p align="center" width="100%">
