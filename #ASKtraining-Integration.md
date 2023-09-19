@@ -69,9 +69,15 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 <p align="center" width="100%">
 <img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>
 
-## Modules
+## Explaining the template
 
-The file contains various tags, such as `name`, `id`, `url`, `tag`, `description`, etc., and includes explanations for nearly all of these tags. Explanations are introduced with a `#`. The hashtag is utilized for comments. Comments do not impact the code and are not visible when displayed. They serve to clarify the required syntax and provide hints regarding the content. Feel free to remove the explanations.
+The template file contains various tags, such as `name`, `id`, `url`, `tag`, `description`, etc., and includes explanations for nearly all of these tags. Explanations are introduced with a `#`. The hashtag is utilized for comments. Comments do not impact the code and are not visible when displayed. They serve to clarify the required syntax and provide hints regarding the content. Feel free to remove the explanations.
+
+As for the module file, the `res` tag holds significant importance; 'res' stands for resource. Following this tag, all integrated resources of the module are listed within single quotes, separated by commas, identified by their `ID`.
+
+<p align="center" width="100%">
+<img width="500" alt="example of the res-tag" src="images/res_tag.png"></p>
+
 
 
 ## Resources
