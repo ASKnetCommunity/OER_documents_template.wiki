@@ -28,7 +28,9 @@ A training program comprises three hierarchical levels. The initial level focuse
 
 A module represents a self-contained teaching unit centered around a specific topic and typically includes a variety of resources (e. g. educational resources, tools, etc.). The creation and management of these modules and resources are facilitated through GitHub and integrated on the [#ASKtraining platform](https://training.asknet.community/).
 
-span
+
+<p align="center" width="100%">
+<img width="800" alt="training structure with modules and resources" src="images/module_resource.jpeg"></p>
 
 # Creating new Modules and Resources
 
