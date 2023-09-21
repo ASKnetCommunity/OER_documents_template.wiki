@@ -41,11 +41,11 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 * Path for the template for Modules:
 
   > Training/_modules/.template/template.md
-  >
+
 * Path for the template for Resources:
 
   > Training/_resources/.template/template.md
-  >
+  
 
 ## Using the Templates
 
