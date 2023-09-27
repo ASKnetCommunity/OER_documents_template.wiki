@@ -45,13 +45,15 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 * Path for the template for Resources:
 
   > Training/_resources/.template/template.md
-  
+
+The code for these templates is also provided at the end of this document.  
 
 ## Using the Templates
 
 * Go to the template in your forked repository (path provided above)
 * Click on the `Code`-Button located in the grey upper row (between `Preview` and `Blame`)
 * Copy the content
+* (Or copy the [code]() provided at the end of this document)
 
 <p align="center" width="100%">
 <img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>
@@ -98,3 +100,43 @@ Following image shows the link symbole provided by a heading.
 
 
 # Create a Pull Request
+-> NOT into main!!  
+-> into developer!!
+
+# Template Code
+In this section you can find the code templates for creating Modules and Resources for #ASKtraining
+
+## Module
+```
+---
+module:
+    name: ''
+    id: 'template'      #can only contain small letters, numbers, minus and underscore. needs to be the same as the file name
+    url: ''     #url that is linked in the table view, can be empty
+    tag: ''     #list, just separated by blank space, e.g. 'Web Open_Source'
+    description: ""
+    pic-url: opentech.jpg
+    duration: 0 #put to 0, introduction time in minutes no function currently, the resources have their own time blocks
+    max-participants: 10
+    min-trainers: 1
+    difficulty: 1   #1-3, 1 is easyest
+    license: '[CC-BY-SA 4.0 International](https://choosealicense.com/licenses/cc-by-sa-4.0/)'
+    res: ['']       #IDs of the resources. e.g. ['askotec'], or if more: ['askotec', 'ohg']
+    # marker
+---  
+```
+## Resource
+```
+---
+resource:
+    name: ''
+    id: 'template'      #can only contain small letters, numbers, minus and underscore. needs to be the same as the file name
+    description: ""
+    url: ''
+    duration: 0     #in minutes
+    difficulty:     #1-3, 1 is easyest
+    cost: 1000      #in $ (dont leave empty, but type 0 instead)
+    license: #e.g. CC BY-SA 4.0
+    # marker
+---
+```
