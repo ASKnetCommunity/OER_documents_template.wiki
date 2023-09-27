@@ -46,14 +46,14 @@ In the forked repository of the [ASKtraining repository](https://github.com/ASKn
 
   > Training/_resources/.template/template.md
 
-The code for these templates is also provided at the end of this document.  
+The [code](#template-code) for these templates is also provided at the end of this document.  
 
 ## Using the Templates
 
 * Go to the template in your forked repository (path provided above)
 * Click on the `Code`-Button located in the grey upper row (between `Preview` and `Blame`)
 * Copy the content
-* (Or copy the [code]() provided at the end of this document)
+* (Or copy the [code](#template-code) provided at the end of this document)
 
 <p align="center" width="100%">
 <img width="800" alt="Template for creating new modules" src="images/template_module.png"></p>
