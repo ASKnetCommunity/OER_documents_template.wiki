@@ -127,15 +127,17 @@ After commiting (safing) your modifications the overview of your forked reposito
 <img width="700" alt="Create new module part 2" src="images/pull_request_open.png"></p>
 
 * Click on `.. commit ahead`
-* You will be navigated to the `Comparing changes` site 
-* In the "base branch" dropdown menu, select the branch of the upstream repository you'd like to merge changes into. **In this case use `development`.**
+* You will be directed to the `Comparing changes` page, which highlights the modifications made. 
+* In the "base branch" dropdown menu, choose the branch from the upstream repository into which you'd like to merge the changes.. **In this case use `development`.**
+* Click on the green `Create pull request` button.
 
 <p align="center" width="100%">
 <img width="900" alt="Create new module part 2" src="images/select_branch.png"></p>
 
+* You will be directed to the `Open a pull request` page, which allows you to title and describe your pull request. Give at least a descriptive and self-explanatory title!
+* Click on the green `Create pull request` button.
 
--> NOT into main!!  
--> into developer!!
+After you've opened your personal pull request, your modifications will undergo a review by members of the #ASKnet team. Once the changes are approved, they will be merged into the master branch.
 
 # Template Code
 In this section you can find the code templates for creating Modules and Resources for #ASKtraining
