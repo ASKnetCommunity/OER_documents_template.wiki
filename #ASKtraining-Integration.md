@@ -124,14 +124,14 @@ Once a pull request is initiated, it enables the owner of the master branch to e
 After commiting (safing) your modifications the overview of your forked repository indicates these changes. 
 
 <p align="center" width="100%">
-<img width="800" alt="Create new module part 2" src="images/pull_request_open.png"></p>
+<img width="700" alt="Create new module part 2" src="images/pull_request_open.png"></p>
 
 * Click on `.. commit ahead`
 * You will be navigated to the `Comparing changes` site 
 * In the "base branch" dropdown menu, select the branch of the upstream repository you'd like to merge changes into. **In this case use `development`.**
 
 <p align="center" width="100%">
-<img width="800" alt="Create new module part 2" src="images/select_branch.png"></p>
+<img width="900" alt="Create new module part 2" src="images/select_branch.png"></p>
 
 
 -> NOT into main!!  
