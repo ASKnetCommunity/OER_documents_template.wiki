@@ -28,7 +28,7 @@ Forking a repository is creating new copy of an existing repository. Forking all
 * If your branch is out-of-date, click the green `Update branch` button.
 
 <p align="center" width="100%">
-<img width="550" alt="Create Fork" src="images/update_branch.png"></p>
+<img width="650" alt="Create Fork" src="images/update_branch.png"></p>
 
 # Modules and Resources
 
@@ -109,6 +109,31 @@ Following image shows the link symbole provided by a heading.
 A resource can encompass various forms, such as a text document, a video, a poster, graphics, or even a tool that is required to complete the tasks within a training. 
 
 # Create a Pull Request
+## What is a Branch
+Branches are used to work on distinct features independently, ensuring that the master branch remains unaffected by any changes. When you create a repository, the master branch serves as the default. Use other branches for development purposes, and merge their changes into the master branch once they are completed. When you fork a repository, you're essentially creating your personal branch of the master branch.
+
+<p align="center" width="100%">
+<img width="800" alt="link provided by heading" src="images/branches_graphic.png"></p>
+
+
+## What is a Pull Request
+A `Pull Request` notifies the owner of the original repository about modifications made within the personal forked repository - your branch of the master repository. These modifications are referred to as `Commits`. The pull request is mandatory to incorporate the updates into the main branch, which serves as the public presentation of the [#ASKtraining](https://training.asknet.community/) platform.  
+Once a pull request is initiated, it enables the owner of the master branch to engage in discussions and review the proposed changes with all collaborators.
+
+## Create Pull Request
+After commiting (safing) your modifications the overview of your forked repository indicates these changes. 
+
+<p align="center" width="100%">
+<img width="800" alt="Create new module part 2" src="images/pull_request_open.png"></p>
+
+* Click on `.. commit ahead`
+* You will be navigated to the `Comparing changes` site 
+* In the "base branch" dropdown menu, select the branch of the upstream repository you'd like to merge changes into. **In this case use `development`.**
+
+<p align="center" width="100%">
+<img width="800" alt="Create new module part 2" src="images/select_branch.png"></p>
+
+
 -> NOT into main!!  
 -> into developer!!
 
