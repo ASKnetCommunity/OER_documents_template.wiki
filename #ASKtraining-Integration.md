@@ -8,19 +8,27 @@ The big difference to a simple folder (local or online) is that a repository rem
 
 Forking a repository is creating new copy of an existing repository. Forking allows you to freely edit a repository without affecting the original copy of the repository. Most commonly, forks are used to either propose changes to someone else’s project or to use someone else’s project as a starting point for your own idea.
 
-- Navigate to the [ASKnetCommunity Training](https://github.com/ASKnetCommunity/Training) repository
-- Click on `Fork`
+* Navigate to the [ASKnetCommunity Training](https://github.com/ASKnetCommunity/Training) repository
+* Click on `Fork`
 
 <p align="center" width="100%">
 <img width="800" alt="Click on Fork" src="images/click_fork.png"></p>
 
-- In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
-- Click on `Create fork`
+* In case you are a memeber in different organizations choose an `Owner` (if you have a personal account only, ignore this step)
+* Click on `Create fork`
 
 <p align="center" width="100%">
 <img width="550" alt="Create Fork" src="images/create_fork.png"></p>
 
-- You will be automaticly redirected to your fork (copy) of the repository in your personal space
+* You will be automaticly redirected to your fork (copy) of the repository in your personal space
+
+**Note:** Before you begin working within your forked repository, ensure that your personal branch is up to date to prevent conflicts.
+
+* Click on the `Sync fork` dropdown.
+* If your branch is out-of-date, click the green `Update branch` button.
+
+<p align="center" width="100%">
+<img width="550" alt="Create Fork" src="images/update_branch.png"></p>
 
 # Modules and Resources
 
@@ -66,7 +74,8 @@ The [code](#template-code) for these templates is also provided at the end of th
 
 * Paste the copied content from the template file into the text area
 * Select a descriptive and self-explanatory name for your module
-* **Don't forget to use the correct file extension / file format!** In this case it should be `.md` (for Markdown). **Never** includeu spaces in your file name.
+* **Don't forget to use the correct file extension / file format!** In this case it should be `.md` (for Markdown).  
+* **Never** include spaces in your file name.
 
 <p align="center" width="100%">
 <img width="800" alt="Create new module part 2" src="images/create_new_module_2.png"></p>
@@ -84,20 +93,20 @@ As for the module file, the `res` tag holds significant importance; 'res' stands
 
 ### Resource
 
-According to the resource file, the `url` tag holds the utmost importance. It establishes the link between the #ASKtraining platform and the **Open Educational Resource** . Simply copy the OER's link and paste it after this tag.
+According to the resource file, the `url` tag holds the utmost importance. It establishes the link between the #ASKtraining platform and the **Open Educational Resource**. Simply copy the OER's link and paste it after this tag.
 
-If the OER is a text document hosted on GitHub, use the link provided under the respective headings. **Please note that a single document can be used for multiple resources!**
+In case the OER is a text document hosted on GitHub, use the link provided under the respective headings. **Please note that a single document can be used for multiple resources!**
 
 Following image shows the link symbole provided by a heading.
-
-* Click on the link icon
-* Copy the URL
-* Paste into your resource file
-
 
 <p align="center" width="100%">
 <img width="700" alt="link provided by heading" src="images/heading_link.png"></p>
 
+* Click on the link icon
+* Copy the URL in the browser
+* Paste into your resource file  
+  
+A resource can encompass various forms, such as a text document, a video, a poster, graphics, or even a tool that is required to complete the tasks within a training. 
 
 # Create a Pull Request
 -> NOT into main!!  
