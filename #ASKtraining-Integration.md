@@ -91,7 +91,8 @@ As for the module file, the `res` tag holds significant importance; 'res' stands
 <p align="center" width="100%">
 <img width="800" alt="example of the res-tag" src="images/res_tag.png"></p>
 
-Each module also includes a descriptive image, which is specified using the `pic-url` tag. To include the image, you only need to provide the image file name with the `pic-url` tag. The image itself should be uploaded to the folder provided for this purpose, located at the following path:
+Each module also includes a descriptive image, which is specified using the `pic-url` tag. To include the image, you only need to provide the image file name with the pic-url tag like this: `pic-url: image_name.jpg`  
+The image itself should be uploaded to the folder provided for this purpose, located at the following path:
 > Training/assets/img/modules
 
 
